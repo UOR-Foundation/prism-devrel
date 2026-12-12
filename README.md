@@ -1,3 +1,8 @@
+<picture>
+  <source srcset="assets/readme-banner.webp" type="image/webp">
+  <img src="assets/readme-banner.png" alt="Prism DevRel: Developer learning resources, UOR Foundation" width="100%">
+</picture>
+
 <p align="center">
   <a href="https://afflom.github.io/prism-devrel/case-studies/"><b>Case studies</b></a>
   ·
@@ -19,6 +24,12 @@
 </p>
 
 # Prism-DevRel
+
+Developers evaluating a formal application need more than a source tree: they need learning resources that explain its behavior, design and limitations. This project connects those resources to the records of a pinned Prism model.
+
+**Start here:** Read [What is published](#what-is-published), then inspect [CONFORMANCE.md](CONFORMANCE.md) for `DR-01` and `DR-02`. The first describes catalog coverage; the second describes refusal of uncovered records or undeclared resources. These are registered obligations, not a new execution result. For the published learning experience, use the case-study link above.
+
+**Contents:** [Published resources](#what-is-published) · [Application builder](#one-prompt-a-whole-prism-app) · [Catalog generation](#how-the-catalog-is-made) · [Model](#the-model) · [Commands](#everyday-commands)
 
 Prism-DevRel is a Prism model of developer relations. Its stakeholders are
 developers, its features are learning resources and its journeys are learning
