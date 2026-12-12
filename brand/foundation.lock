@@ -3,7 +3,7 @@
   "about": "uor.foundation, the brand authority of every brand and design facet: these files, copied byte for byte into brand/foundation/ (scripts/experience/authority.py).",
   "source": {
     "repository": "UOR-Foundation/website",
-    "commit": "d5230802936b125abb493f809e27df7d2899f63f"
+    "commit": "9ddefdc8e7bb4fcb075632f81f605466c9f7b80c"
   },
   "files": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "path": "src/site/copy.ts",
-      "sha256": "4e2a02af85780cf20bfb7165edea3066fb50c074137c8d41ba77436d00f7a483"
+      "sha256": "a64fb0a98b18f1da668aeebcd9ff36ab589a9eb5f637af30a97ca39d7dfdb084"
     },
     {
       "path": "public/favicon.png",
