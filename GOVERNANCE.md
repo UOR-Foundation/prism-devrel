@@ -25,3 +25,15 @@ Follow [SECURITY.md](SECURITY.md); do not post vulnerabilities publicly. Private
 At baseline readback (2026-11-25), `main` was reported **unprotected** with no effective rulesets and no enforced required contexts. A written rule is not a configured GitHub rule. The intended Tier 2 minimum is a PR gate, native exact-head bootstrap acceptance sourced to the verified GitHub Actions integration, and deletion/non-fast-forward protection. Do not install required contexts or bypass exceptions by guesswork. Owner-controlled settings activation must be followed by settings readback and negative/positive tests. GitHub Pages and generated-catalog automation must continue functioning with controls in place.
 
 CI runner minutes, merge latency and monetary impact: **NOT_MEASURED**.
+
+## Decisions
+
+### Foundation common governance alignment
+
+The [Foundation Framework v2.3](https://github.com/UOR-Foundation/.github/blob/main/governance/GOVERNANCE.md) and [Repository Standards](https://github.com/UOR-Foundation/.github/blob/main/STANDARDS.md) apply, including the neutral baseline in section 6.3. Qortara Logic is preferred, not a universal runtime dependency. Use approved connected or native tools where available, or the portable issue/PR procedure; distinguish actual qualification from advisory evaluation. Preserve locked product acceptance and record exact revision, applicable requirements, results, authority and readback. Never fabricate ledger or Shadow Genome evidence.
+
+The earlier Tier 0 observation in [issue #30](https://github.com/UOR-Foundation/prism-devrel/issues/30) is historical. Current connected observations at base `dbd4e76d` report `main protected: false` and 0 returned rulesets including parents. Reconcile the discrepancy through authorized effective-policy inspection; do not infer a settings change or waive stronger controls. Generated-catalog direct-push automation and Pages publication require separate enforcement and authority review. Local appointments and exceptions remain NOT_ESTABLISHED.
+
+## Amendments
+
+Use the Foundation's authenticated amendment and exception process. The repository-specific delegated amendment authority remains NOT_ESTABLISHED; preserve existing stricter product and provider requirements until reconciled by the accountable owner.
